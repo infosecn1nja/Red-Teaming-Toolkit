@@ -432,3 +432,5 @@ This repository contains cutting-edge open-source security tools (OST) that will
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](http://creativecommons.org/publicdomain/zero/1.0)
 
 To the extent possible under law, Rahmat Nurfauzi &#34;@infosecn1nja&#34; has waived all copyright and related or neighboring rights to this work.
+
+* [CISA KEV and NVD CVE Vulnerability MCP](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Free MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE records.
